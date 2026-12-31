@@ -188,31 +188,4 @@ python -m testpack.run -o pack --kinds vector                                   
 Measured so far: vector drawings of the test pack 317 of 317 connections right; scans at 200 dpi about 80 %. A 306-page PDF
 loads in about 30 s, and comparing it with itself gives no change. On the sample pair all 14 planted changes are found.
 
-## 10. Not done or not proven
 
-1. **Never run with a real API key.** Both clients were tested only against the stand-ins. First job: run the sample
-   questions with a real key and fix what fails.
-2. Not tried on Windows, nor on real company specs.
-3. PDF tables without ruled lines are not stored as rows; the LLM can only read them as page text.
-4. Search is by words, not by meaning. "Input oscillator" does not find "reference clock". The most likely cause of missed
-   answers. Options: synonyms in the prompt, a project word list, or local embeddings.
-5. `trace` passes through each block from all inputs to all outputs. It does not know mux settings, and it joins blocks with the
-   same name on different pages by assumption.
-6. The free models of NVIDIA change often.
-7. Excel: one table per sheet, no `.xls`.
-8. One user on one computer. No accounts, no shared server.
-
-## 11. Pitfalls met before
-
-- `follow()` in `web/diagrams.js` uses the same rule for wires without arrowheads as `Tools._way` in `chat.py`. Change both.
-- `drawing()` in `brand.js` is the only place that sets HTML from a string, for fixed drawings only.
-- Colours come from the variables at the top of `app.css`; check every change in light and dark.
-- In `core.js`, `el()` skips `false` and sets `aria-*` to the text "true". Spec text must never go in as HTML; use `el()`.
-- MuPDF is not thread safe: open and render only while holding `DRAW` in `app.py`.
-- Reading and comparing run in a separate process, so they share nothing with the server except the database and files.
-- On a wire without arrowheads, two inputs that share it do not feed each other. `wiring.to_netlist` and `Tools._way` handle
-  this by the side of the block on which the pin sits. Keep them in step.
-- Coordinates in the graph belong to the straightened page (`pages.sheet`) when a scan was tilted, not to the original.
-- The comparison must read both versions of a drawing with the same reader, or reading differences look like changes
-  (`figures._read_both`).
-- `.gitignore` lists `config.json` because it will hold a key.
