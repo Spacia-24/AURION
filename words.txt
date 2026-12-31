@@ -1,0 +1,2 @@
+# Optional. Signal names or words of your project, one or more per line, for example copied from a port list.
+# They help to read small, blurred pictures. Nothing is built in: with no words here, only the page itself is used.

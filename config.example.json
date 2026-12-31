@@ -1,0 +1,9 @@
+{
+  "provider": "nvidia",
+  "api_key": "",
+  "nvidia_api_key": "",
+  "model": "auto",
+  "effort": "",
+  "send_page_images": true,
+  "base_url": ""
+}
