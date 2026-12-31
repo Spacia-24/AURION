@@ -1,5 +1,16 @@
 # AURION
 
+This tool is used to extract and parse contents from the pdf(aimed for hardware specification files) and an in built agent is there for the user query. 
+Functionalities:
+1. Can extract the connectivity information from the block diagrams.
+2. Database support to store the information for later access.
+3. Can visualise the wirings and connections across the page.(Overlay functionality)
+4. Can compare two different versions of specification files. Support both .pdf and .xl format.
+5. User can configure their own api key for the API call. Currently supports the Gemini and Nvidia Api keys. (Need to configure it in Config.json)
+6. Cache support to store the past searches and extractions.
+7. User can add many related spec to one unified project.
+
+
 One window for hardware specs: read them into a database, look at the diagrams, compare versions, and ask questions.
 
 | Part | What it does |
