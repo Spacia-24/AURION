@@ -1,7 +1,10 @@
 # AURION
 
 This tool is used for extracting and parsing the contents from pdf and Excel files (aimed for hardware specification files) and an AI support is there for the user query. 
-Functionalities:
+
+
+Functions:
+
 1. Can extract the connectivity information from the block diagrams.
 2. Database support to store the information for later access.
 3. Can visualise the wirings and connections across the page.(Overlay functionality)
