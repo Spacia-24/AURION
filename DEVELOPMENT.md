@@ -23,7 +23,7 @@ window). The tkinter window is gone; its features are the Diagrams tab.
 **The central idea:** the LLM never gets the whole spec. It gets a question and ten lookup tools. Plain code does the
 searching, counting and signal tracing. The LLM only decides what to look up and explains the result.
 
-## 2. Decisions already made (do not reverse without asking Mahesh)
+## 2. Decisions already made 
 
 - One database per **project**, not per file or per user. A project holds many specs, a spec holds many versions.
 - PDF is compared with PDF, Excel with Excel. Never mixed.
